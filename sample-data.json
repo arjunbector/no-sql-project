@@ -1,0 +1,53 @@
+[
+  {
+    "name": "Arjun Bector",
+    "email": "arjun@gmail.com",
+    "age": 21,
+    "skills": ["React", "Node.js", "MongoDB"],
+    "socialLinks": {
+      "github": "github.com/arjunbector",
+      "linkedin": "linkedin.com/in/arjunbector"
+    },
+    "createdAt": "2025-10-17T09:00:00Z"
+  },
+  {
+    "name": "Priya Sharma",
+    "email": "priya@gmail.com",
+    "age": 20,
+    "interests": ["UI/UX", "Photography"],
+    "projects": [
+      { "title": "Portfolio Website", "year": 2025 },
+      { "title": "Branding Design", "year": 2024 }
+    ],
+    "createdAt": "2025-09-15T10:30:00Z"
+  },
+  {
+    "name": "Rahul Mehta",
+    "email": "rahul@gmail.com",
+    "age": 22,
+    "hobbies": ["Cricket", "Music"],
+    "location": "Pune",
+    "createdAt": "2025-08-25T15:45:00Z"
+  },
+  {
+    "name": "Vikram Singh",
+    "email": "vikram@gmail.com",
+    "achievements": ["Hackathon Winner", "Open Source Contributor"],
+    "address": { "city": "Delhi", "pincode": 110001 },
+    "skills": ["Python", "Flask"],
+    "createdAt": "2025-07-30T18:10:00Z"
+  },
+  {
+    "name": "Sneha Iyer",
+    "email": "sneha@gmail.com",
+    "age": 23,
+    "skills": ["Data Analysis", "SQL", "Python"],
+    "experience": {
+      "company": "TechNova",
+      "role": "Data Intern",
+      "durationMonths": 6
+    },
+    "certifications": ["Google Data Analytics", "Excel for Business"],
+    "createdAt": "2025-06-20T11:20:00Z"
+  }
+]
